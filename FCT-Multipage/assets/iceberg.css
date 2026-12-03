@@ -1,0 +1,22 @@
+
+.ice-fig{position:relative;width:100%;max-width:640px;aspect-ratio:8/9;margin-inline:auto;--wy:29%}
+.ice-fig::before{content:"";position:absolute;inset:-8% -12% 34% -12%;background:radial-gradient(55% 50% at 62% 34%,rgba(0,217,41,.13),transparent 70%);pointer-events:none}
+.ice-fig canvas{position:absolute;inset:0;width:100%;height:100%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.ice-fig .leaders{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ice-fig .leaders line{stroke:rgba(190,255,222,.5);stroke-width:1;vector-effect:non-scaling-stroke}
+.ice-fig .dot{position:absolute;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:#baffdc;box-shadow:0 0 0 4px rgba(186,255,220,.18)}
+.ice-fig .q{position:absolute;width:26%;font:500 clamp(13px,1.45vw,18px)/1.28 Inter,sans-serif;color:#eaf3f6;letter-spacing:-.005em}
+.ice-fig .q.r{text-align:right}
+.ice-fig .q .n{display:none}
+.ice-fig .wl{position:absolute;left:2%;font:500 10.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:#7f93a3}
+.ice-fig .wl.a{top:calc(var(--wy) - 4.2%)}
+.ice-fig .wl.b{top:calc(var(--wy) + 1.6%)}
+.ice-fig .cap{position:absolute;left:0;right:0;bottom:1.5%;text-align:center;font-size:13px;color:#7f93a3}
+@media(max-width:600px){.ice-fig .q{font-size:11.5px;width:28%}.ice-fig .wl{font-size:8.5px}.ice-fig::before{inset:0}}
+
+.v-ed .q{width:24%;padding:9px 11px;border:1px solid rgba(255,255,255,.1);border-radius:12px;background:rgba(15,23,32,.78);backdrop-filter:blur(6px);font-size:clamp(12px,1.2vw,15px)}
+.v-ed .q .n{display:block;font:600 10.5px/1 ui-monospace,Menlo,monospace;letter-spacing:.14em;color:#00D929;margin-bottom:7px}
+.v-ed .q.r{text-align:left}
+.v-ed .leaders line{stroke:rgba(255,255,255,.28)}
+.v-ed .dot{background:#00D929;box-shadow:0 0 0 4px rgba(0,217,41,.25)}
+@media(max-width:600px){.v-ed .q{background:none;border:0;padding:0;backdrop-filter:none;width:28%}.v-ed .q .n{display:none}}
