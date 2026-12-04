@@ -8728,3 +8728,9 @@ body .site-header .container.nav{
 @media (prefers-reduced-motion: reduce) {
   #section-rail .rail-toggle { transition: none; }
 }
+
+@media (max-width: 900px) {
+  .site-header .brand .brand-shield { flex: none; }
+  .site-header .brand-lockup { white-space: normal; }
+  .site-header .brand-lockup strong { font-size: clamp(13px, 3.7vw, 15px); }
+}
